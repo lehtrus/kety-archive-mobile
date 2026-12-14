@@ -1,0 +1,1 @@
+window.KETY_CONFIG = {futureMessage: 'Kety, se você está lendo isso, um ano passou. Espero que tenha vivido coisas incríveis, conhecido lugares novos e colecionado histórias boas. E espero que a gente ainda esteja compartilhando as pequenas novidades do dia a dia.'};

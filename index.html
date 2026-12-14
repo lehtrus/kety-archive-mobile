@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Um pequeno arquivo digital de amizade, memórias e histórias. Uma homenagem para Kety.">
+  <title>KETY ARCHIVE — Um arquivo de amizade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="./config.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="topline"><span>ARQUIVO Nº 001</span><span>UMA AMIZADE, MUITAS MEMÓRIAS</span><span>EDIÇÃO DIGITAL · 2026</span></div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#inicio" aria-label="Kety Archive — início">KETY<span>.</span></a>
+    <nav class="desktop-nav" aria-label="Navegação principal">
+      <a href="#arquivo">ARQUIVO</a><a href="#saudades">SAUDADES</a><a href="#carta">A CARTA</a><a href="#memorias">MEMÓRIAS</a><a href="#final">ATÉ LOGO</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Abrir menu">☰</button>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Menu para celular">
+    <a href="#arquivo">ARQUIVO</a><a href="#saudades">SAUDADES</a><a href="#carta">A CARTA</a><a href="#memorias">MEMÓRIAS</a><a href="#final">ATÉ LOGO</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-meta mono"><span>UM LAÇO QUE ATRAVESSA DISTÂNCIAS</span><span>CONEXÃO DE AMIZADE ATIVA</span></div>
+      <div class="hero-copy">
+        <p class="eyebrow">UM PRESENTE DIGITAL PARA KETY</p>
+        <h1>UM PEQUENO<br>UNIVERSO<br>PARA <em>KETY.</em></h1>
+        <p class="hero-sub">Algumas amizades merecem ter<br>seu próprio cantinho na internet.</p>
+        <a class="outline-link" href="#arquivo">ENTRAR NO ARQUIVO <span>✳</span></a>
+      </div>
+      <div class="hero-flower" aria-hidden="true"><img src="assets/lirio-principal.png" alt=""></div>
+      <div class="hero-stamp mono">ARQUIVO<br>×<br>KETY<br><small>AMIZADE ATIVA</small></div>
+      <div class="hero-bottom mono"><span>MEMÓRIAS / 001—∞</span><span>ROLE PARA EXPLORAR ↓</span></div>
+    </section>
+
+    <section class="music-section reveal" aria-label="Player de música">
+      <div class="section-kicker"><span>01 / TRILHA SONORA</span><span>OUÇA COM CALMA</span></div>
+      <div class="sound-layout">
+        <div class="sound-art"><img src="assets/lirio-principal.png" alt="Lírio vermelho"><span>FAIXA 01 / PARA KETY</span></div>
+        <div class="sound-content"><span class="tiny-label">A TRILHA DESTE ARQUIVO</span><h2>Uma música para você.</h2>
+          <div class="local-player"><button type="button" id="lilyPlay" class="lily-button" aria-label="Reproduzir Matilda"><img class="lily-icon" src="assets/lirio-principal.png" alt=""></button><div><strong>Matilda</strong><p>Harry Styles · 4:06</p><span id="audioStatus" aria-live="polite">Toque no lírio para ouvir.</span></div></div><audio id="matildaAudio" controls preload="metadata" src="assets/matilda.mp3"></audio>
+          <a class="spotify-open" href="https://open.spotify.com/intl-pt/track/6uvh0In7u1Xn4HgxOfAn8O" target="_blank" rel="noopener">OUVIR NO SPOTIFY ↗</a>
+        </div>
+      </div>
+      <article class="song-meaning"><span class="tiny-label">NOTA PESSOAL / 01</span><h3>Por que escolhi essa música?</h3><p>Em vez da nostalgia de um laço que mudou com o tempo, ela fala sobre <strong>acolhimento, família escolhida e apoio incondicional a um amigo que passou por momentos difíceis.</strong></p><p>Você acabou sendo uma das pessoas que me salvaram sem nem perceber. Sua presença tornou dias difíceis um pouco mais leves. Algumas pessoas se tornam abrigo sem sequer saber. E você foi uma delas, Kety.</p></article>
+    </section>
+
+    <section class="archive-section section-pad reveal" id="arquivo">
+      <div class="section-heading"><span class="section-number">02 — PERFIL</span><h2>O ARQUIVO<br><em>DA KETY.</em></h2><p>Um registro do que sua presença significa para mim.</p></div>
+      <div class="archive-layout">
+        <div class="file-card">
+          <div class="file-top mono"><span>FICHA Nº 001-K</span><span class="red-dot">● CONFIDENCIAL</span></div>
+          <div class="file-name">KETY<span>.DAT</span></div>
+          <div class="file-line"><span>CODINOME</span><strong>Kety</strong></div>
+          <div class="file-line"><span>ESPECIALIDADE</span><strong>Fazer os dias mais leves</strong></div>
+          <div class="file-line"><span>O QUE ELA TRANSMITE</span><strong>Acolhimento e presença</strong></div>
+          <div class="file-line"><span>O QUE ELA DEIXA</span><strong>Leveza nos dias difíceis</strong></div>
+          <div class="file-line"><span>LUGAR NA MINHA HISTÓRIA</span><strong>Família escolhida</strong></div>
+          <div class="file-line"><span>DISTÂNCIA</span><strong>Apenas geográfica</strong></div><div class="file-line"><span>STATUS</span><strong>Amizade ativa</strong></div><div class="barcode" aria-hidden="true"></div>
+          <p class="file-foot mono">NÃO APAGAR · CÓPIA ÚNICA · 001/001</p>
+        </div>
+        <figure class="torn-note"><img src="assets/petalas-vermelhas.webp" alt="" class="note-petals"><blockquote>“Uma amiga incrível,<br>com um coração gigante<br>e uma presença que faz<br>toda a diferença.”</blockquote><figcaption>— REGISTRO DE UMA AMIZADE</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="miss-section section-pad reveal" id="saudades">
+      <div class="section-heading"><span class="section-number">03 — PEQUENAS COISAS</span><h2>COISAS QUE<br>VOU <em>SENTIR FALTA.</em></h2><p>As coisas simples que, sem perceber, viraram parte dos dias.</p></div>
+      <div class="memory-grid">
+        <article class="memory-note note-a">Ter alguém para <br>perturbar.</article>
+        <article class="memory-note note-b">Conversas <br>aleatórias.</article>
+        <article class="memory-note note-c">As risadas que <br>surgiam do nada.</article>
+        <article class="memory-note note-d">Os pequenos <br>momentos de sempre.</article>
+        <article class="memory-note note-e">Saber que você <br>está por perto.</article>
+        <article class="memory-note note-f">Todas as coisas que <br>a gente nem imaginava <br>que sentiria falta.</article>
+      </div>
+    </section>
+
+    <section class="letter-section section-pad reveal" id="carta">
+      <div class="section-heading"><span class="section-number">04 — CORRESPONDÊNCIA</span><h2>UMA CARTA<br><em>PARA KETY.</em></h2><p>Abra quando quiser lembrar que a distância não apaga o que importa.</p></div>
+      <article class="letter-paper">
+        <div class="letter-top mono"><span>PARA: KETY</span><span>CONFIDENCIAL</span><span>01 / 01</span></div>
+        <div class="letter-content">
+          <p>Kety,</p>
+          <p>Confesso que ainda estou tentando me acostumar com a ideia de que você vai embora. Principalmente depois de descobrir que isso vai acontecer logo no início do ano. Acho que não caiu completamente a ficha de que, daqui a pouco, não vou mais ter você por perto pra perturbar, falar besteira, compartilhar minhas idiotices e tirar sua paz sempre que me der vontade. E, sinceramente, não sei quem vai sentir mais falta disso: você ou eu, que vou perder uma das minhas vítimas favoritas.</p>
+          <p>Brincadeiras à parte, é estranho pensar em como a gente se acostuma com a presença de algumas pessoas. As conversas, as risadas, as implicâncias, os momentos mais aleatórios e até aquelas coisas que parecem pequenas demais pra serem lembradas. Tudo isso vai se tornando parte da rotina, e a gente nem percebe o quanto é especial até descobrir que, em algum momento, aquilo vai deixar de fazer parte dos nossos dias.</p>
+          <p>Queria aproveitar essa oportunidade pra dizer o quanto sua amizade é importante pra mim. Talvez eu não demonstre da maneira mais bonita ou não fale isso tantas vezes quanto deveria, mas sou muito feliz por ter você na minha vida. Obrigada por cada conversa, por cada momento, por todas as risadas e por ter sido alguém com quem pude compartilhar tantos pedacinhos da minha vida. Você é uma daquelas pessoas que tornam os dias mais leves simplesmente por estarem presentes.</p>
+          <p>E, por mais que eu esteja genuinamente feliz por você e por tudo que ainda vai viver nessa nova fase, seria mentira dizer que não fico triste com a sua partida. Vou sentir falta da sua presença, de poder te encontrar e de saber que você está por perto. Acho que o mais difícil dessas mudanças é perceber que a vida continua acontecendo, só que algumas pessoas deixam de estar tão acessíveis quanto antes.</p>
+          <p>Mas quero que você aproveite tudo. Conheça lugares, pessoas, viva experiências, erre, acerte e construa histórias que um dia vai ter orgulho de contar. Espero que encontre motivos pra sorrir em cada pedacinho dessa nova etapa e que nunca duvide do quanto merece coisas boas.</p>
+          <p>E não pense que mudar de cidade vai te livrar de mim, porque infelizmente não funciona assim. Vou continuar te perturbando, mandando mensagens aleatórias e aparecendo quando você menos esperar. A distância pode até mudar nossa rotina, mas não precisa mudar o carinho que tenho por você.</p>
+          <p>Obrigada por ter sido uma parte tão bonita da minha história, Kety. Se algum dia a saudade bater, espero que você se lembre de que, por aqui, vai continuar existindo alguém que torce muito por você e que adoraria poder voltar a viver mais um pouquinho de todos esses momentos.</p>
+          <p>Não sei como vai ser daqui pra frente, mas espero que a gente nunca se torne duas pessoas que um dia foram próximas e hoje só sabem das novidades uma da outra por acaso. Quero continuar sabendo das suas conquistas, das suas histórias, das suas reclamações e até das coisas mais insignificantes do seu dia.</p>
+          <p>Acho que, no fim, é isso que eu queria te dizer: sua mudança vai levar você pra outro lugar, mas não apaga o lugar que conquistou na minha vida. E, mesmo que eu ainda tenha muito tempo pra te perturbar antes de você ir, já sei que vou sentir falta até daquilo que hoje parece tão comum.</p>
+          <p>Te adoro muito, Kety. Vai ser feliz, viu? Mas não esquece de mim, porque eu definitivamente não vou esquecer de você.</p>
+        </div>
+        <div class="letter-bottom mono"><span>ARQUIVO PESSOAL · NÃO DESCARTAR</span><span>✳</span></div>
+      </article>
+    </section>
+
+    <section class="terminal-section section-pad reveal" id="memorias">
+      <div class="terminal-window">
+        <div class="terminal-bar"><span class="terminal-lights">● ● ●</span><span>AMIZADE.EXE — TERMINAL DE MEMÓRIAS</span><span>001</span></div>
+        <div class="terminal-body mono">
+          <p>&gt; iniciando amizade.exe...</p><p>&gt; carregando boas lembranças...</p><p>&gt; compilando perturbação...</p>
+          <p>&gt; distância != esquecimento</p><p>&gt; status_da_amizade = <b>"ATÉ ONDE A VIDA PERMITIR"</b>;</p>
+          <p class="terminal-success" id="terminalSuccess">&gt; TODAS AS MEMÓRIAS FORAM SALVAS.</p>
+          <span class="terminal-cursor">█</span>
+        </div>
+      </div>
+      <div class="terminal-aside"><span class="section-number">05 — SISTEMA</span><h2>NÃO EXISTE<br>BOTÃO DE<br><em>DESINSTALAR.</em></h2><p>Algumas conexões não dependem de wi-fi, endereço ou distância.</p></div>
+    </section>
+
+    <section class="error-section section-pad reveal">
+      <span class="section-number">06 — ERRO DO SISTEMA</span>
+      <div class="error-code">404</div>
+      <h2>KETY NÃO<br>ENCONTRADA<span>.</span></h2>
+      <p>ERRO: SUA PERTURBAÇÃO FAVORITA ESTÁ MUDANDO DE ENDEREÇO.</p>
+      <button class="solid-button" id="findButton">TENTAR LOCALIZAR ↗</button>
+      <p class="find-result mono" id="findResult" aria-live="polite"></p>
+    </section>
+
+    <section class="timecapsule-section section-pad reveal">
+      <div class="capsule-copy"><span class="section-number">07 — MENSAGEM DO FUTURO</span><h2>ABRIR<br>DAQUI A<br><em>UM ANO.</em></h2><p>Uma pequena cápsula do tempo para lembrar que a história continua sendo escrita.</p></div>
+      <button class="envelope" id="envelopeButton" aria-expanded="false"><span class="envelope-flower">✿</span><span class="envelope-label">TOQUE PARA ABRIR</span></button>
+      <div class="future-message" id="futureMessage" hidden>
+        <p>Kety, se você está lendo isso, um ano passou. Espero que tenha vivido coisas incríveis, conhecido lugares novos e colecionado histórias boas. E espero, principalmente, que a gente ainda esteja compartilhando as pequenas novidades do dia a dia.</p>
+      </div>
+    </section>
+
+    <section class="ending-section reveal" id="final">
+      <img src="assets/lirio-principal.png" alt="" class="ending-flower">
+      <span class="section-number">FIM DO ARQUIVO · MAS NÃO DA HISTÓRIA</span>
+      <h2>ATÉ A<br>PRÓXIMA<span>.</span></h2>
+      <p>A distância muda lugares,<br>não amizades.</p>
+      <div class="ending-sign mono">Com carinho,<br><strong>Letz.</strong> <span>✳</span></div>
+      <div class="end-code mono">KETY_ARCHIVE // 001 // CONEXÃO ATIVA</div>
+    </section>
+  </main>
+  <footer class="site-footer mono"><span>KETY ARCHIVE · 2026</span><span>FEITO COM MEMÓRIAS E UM POUCO DE CAOS.</span><a href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+</body>
+</html>
