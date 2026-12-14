@@ -1,8 +1,7 @@
 # KETY ARCHIVE
 
 Site estático de memórias feito para a Kety. Os arquivos do site ficam na raiz
-do repositório, e o GitHub Pages publica essa pasta automaticamente após cada
-push para `main`.
+do repositório e são publicados pelo GitHub Pages a partir da branch `main`.
 
 ## Executar localmente
 
@@ -10,5 +9,5 @@ Abra `index.html` no navegador ou execute `INICIAR_SITE.bat` no Windows.
 
 ## Publicação
 
-Depois de habilitar o GitHub Pages usando GitHub Actions nas configurações do
-repositório, o workflow em `.github/workflows/pages.yml` publica o site.
+Nas configurações do repositório, habilite o GitHub Pages usando a branch
+`main` e a pasta raiz (`/`). Cada push para `main` atualiza o site.
